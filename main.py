@@ -22,7 +22,7 @@ app = FastAPI(
 # CORS middleware
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["ai-bias-finder.netlify.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -379,3 +379,4 @@ if __name__ == "__main__":
     print("="*70 + "\n")
     
     uvicorn.run(app, host="127.0.0.1", port=8000)
+
